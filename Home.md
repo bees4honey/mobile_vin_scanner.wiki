@@ -1,1 +1,0 @@
-Welcome to the mobile_vin_scanner wiki!
