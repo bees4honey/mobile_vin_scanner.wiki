@@ -12,6 +12,7 @@ We have 4 versions of Mobile VIN Scanner SDK:
 * [[Native Android SDK|https://github.com/bees4honey/mobile_vin_scanner/wiki/Native-Android-SDK]]
 * [[PhoneGap plugin for iOS (Demo project)|https://github.com/bees4honey/mobile_vin_scanner/wiki/Phonegap-plugin-for-iOS]]
 * [[PhoneGap plugin for Android (Demo project)|https://github.com/bees4honey/mobile_vin_scanner/wiki/Phonegap-plugin-for-Android]]
+
 ## Licensing
 You are free to download any of our projects and use it in development purpose inside your app.
 
