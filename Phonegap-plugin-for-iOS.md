@@ -1,0 +1,1 @@
+Phonegap plugin for iOS
