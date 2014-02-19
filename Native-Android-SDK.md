@@ -1,1 +1,3 @@
-Page for description of Native Android SDK
+Page for description of Native Android SDK.
+
+Will be ready soon! 
