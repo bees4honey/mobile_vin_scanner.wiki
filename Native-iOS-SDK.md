@@ -36,7 +36,8 @@ License file. Optional. куда надо подсовывать файл с л�
 ##libScanLib.a  она не так называется по-моему =) надо правильное название воткнуть
 VINScanner SDK statiс library.
 
-#Adding SDK into the project
+# SDK Usage
+##Adding SDK into the project
 The file with the static library and header file should be included into the project.
 
 SDK involves dependences from the following frameworks:
@@ -51,11 +52,9 @@ SDK involves dependences from the following frameworks:
 **Important! **
 The application should be built with -ObjC key. SDK classes can't be used with iOS versions older than 5.0
 
-# SDK Usage
+## Description of classes and protocols
 
 It is possible to check when SDK is ready for work by calling SL_CheckReadyStatus - returns ScannerController status (readiness or error). A verification of license file, number of uses in the trial mode, presence of a cam on a device and availability of frameworks necessary for use are carried out. Check of the cam presence is not carried out on a simulator.
-
-## Description of classes and protocols
 
 ### B4HScannerController
 The main scanner class. It displays an image from the camera without any control elements. There is a bees4honey logo in a trial mode. Both landscape and portrait orientations are supported. Start of a cam and the process of recognition happens at controller’s viewWillAppear. A stop and cam disability takes places at viewDidDisappear.
@@ -99,7 +98,7 @@ The protocol of a delegate which receives the code recognized by the scanner. An
 - (void)scanner:(ScannerController *)scanner gotCode:(NSString *)code;
 @end
 
-## Scanning of codes
+## Scanning VIN barcodes
 
 By default scanning is carried out horizontally (from left to right) along the line passing exactly in the middle of the screen in both portrait and landscape orientations. 
 
