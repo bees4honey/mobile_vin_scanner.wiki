@@ -1,4 +1,4 @@
-Page for description of Native Android SDK.
+Page for description of PhoneGap plugin for Android
 
 Will be ready soon! 
 
