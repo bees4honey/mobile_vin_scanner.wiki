@@ -8,10 +8,10 @@ So we created our own VIN Scanner technology keeping in mind that it should be: 
 Our SDK is intended to scan only VIN barcode and nothing more, so we have optimized scanning for this one task. We do not use all amount of data received from camera, that's why our SDK is fast. Also as far as we know that we are going to scan VIN, we have implemented verification algorithms, which ensure that VIN number received is correct.
 ## Versions
 We have 4 versions of Mobile VIN Scanner SDK:
-* Native iOS SDK
-* Native Android SDK
-* Phonegap plugin for iOS (Demo project)
-* Phonegap plugin for Android (Demo project)
+* [[Native iOS SDK|https://github.com/bees4honey/mobile_vin_scanner/wiki/Native-iOS-SDK]]
+* [[Native Android SDK|https://github.com/bees4honey/mobile_vin_scanner/wiki/Native-Android-SDK]]
+* [[PhoneGap plugin for iOS (Demo project)|https://github.com/bees4honey/mobile_vin_scanner/wiki/Phonegap-plugin-for-iOS]]
+* [[PhoneGap plugin for Android (Demo project)|https://github.com/bees4honey/mobile_vin_scanner/wiki/Phonegap-plugin-for-Android]]
 ## Licensing
 You are free to download any of our projects and use it in development purpose inside your app.
 
