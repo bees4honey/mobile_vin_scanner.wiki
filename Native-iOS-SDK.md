@@ -85,13 +85,10 @@ It is possible to check when SDK is ready for work by calling CheckReadyStatus -
 
 It’s possible to check whether scanning and recognition process is working, start and stop scanner by calling these functions: 
 
-- (BOOL) isRunning;
-
-- (void) startScanning;
-
-- (void) startScanningWithOrientation:(B4HScannerOrientation) orientation;
-
-- (void) stopScanning;
+    - (BOOL) isRunning;
+    - (void) startScanning;
+    - (void) startScanningWithOrientation:(B4HScannerOrientation) orientation;
+    - (void) stopScanning;
 
 By default scanning is carried out horizontally (from left to right) along the line passing exactly in the middle of the screen in both portrait and landscape orientations. 
 
@@ -107,19 +104,19 @@ VIN barcodes can also be scanned vertically. In some cases it may be useful, for
 
 You can change scanning direction to vertical either by calling startScanningWithOrientation or by setting scanOrientation property in B4HScannerController:
 
-- (void) changeScanOrientation
-{   
-    //parentScanner is instance of B4HScannerController
-
-    if (self.parentScanner.scanOrientation == B4HOrientationVertical)  
-    {  
-        self.parentScanner.scanOrientation = B4HOrientationHorizontal;  
+    - (void) changeScanOrientation
+    {   
+        //parentScanner is instance of B4HScannerController
+    
+        if (self.parentScanner.scanOrientation == B4HOrientationVertical)  
+        {  
+            self.parentScanner.scanOrientation = B4HOrientationHorizontal;  
+        }  
+        else  
+        {  
+            self.parentScanner.scanOrientation = B4HOrientationVertical;  
+        }  
     }  
-    else  
-    {  
-        self.parentScanner.scanOrientation = B4HOrientationVertical;  
-    }  
-}  
 
 On a simulator scanning of a code is emulated by clicking "return code" button, located in the center of the screen.
 
@@ -128,16 +125,16 @@ The class serves for modification of scanner interface. Having inherited an arbi
  
 The use of classes inherited from CameraOverlayViewController in the application is not a necessary thing, as on default ScannerController contains CameraOverlayViewController. At the start on a simulator this controller displays a button in the centre, which imitates code scanning. ScannerController is built into the hierarchy of app controllers, but not CameraOverlayViewController.
 
-@interface CameraOverlayViewController : UIViewController { }
-@property (nonatomic, assign) ScannerController *parentScanner;
-@end
+    @interface CameraOverlayViewController : UIViewController { }
+    @property (nonatomic, assign) ScannerController *parentScanner;
+    @end
 
 
 ### ScannerDelegate
 The protocol of a delegate which receives the code recognized by the scanner. Any controller, not only CameraOverlayViewController, can be in the role of a delegate.
 
-@protocol ScannerDelegate <NSObject>
-@required
-- (void)scanner:(ScannerController *)scanner gotCode:(NSString *)code;
-@end
+    @protocol ScannerDelegate <NSObject>
+    @required
+    - (void)scanner:(ScannerController *)scanner gotCode:(NSString *)code;
+    @end
 
