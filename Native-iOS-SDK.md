@@ -62,26 +62,26 @@ The main scanner class. It displays an image from the camera without any control
 
 It is possible to check when SDK is ready for work by calling CheckReadyStatus - returns ScannerController status (readiness or error). A verification of license file, number of uses in the trial mode, presence of a cam on a device and availability of frameworks necessary for use are carried out. Check of the cam presence is not carried out on a simulator.
 
-`typedef enum`
-`{`
-	`B4HOrientationHorizontal = 0,`
-	`B4HOrientationVertical = 1`
-`}`
-`B4HScannerOrientation;`
+`typedef enum
+{
+	B4HOrientationHorizontal = 0,
+	B4HOrientationVertical = 1
+}
+B4HScannerOrientation;
 
-`@interface B4HScannerController : UIViewController`
-`- (id) initWithOrientation:(B4HScannerOrientation) ScanOrientation;`
-`- (void) startScanningWithOrientation:(B4HScannerOrientation) orientation;`
-`- (BOOL) isRunning;`
-`- (void) startScanning;`
-`- (void) stopScanning;`
-`- (B4HScannerLibraryStatus) CheckReadyStatus;`
+@interface B4HScannerController : UIViewController
+- (id) initWithOrientation:(B4HScannerOrientation) ScanOrientation;
+- (void) startScanningWithOrientation:(B4HScannerOrientation) orientation;
+- (BOOL) isRunning;
+- (void) startScanning;
+- (void) stopScanning;
+- (B4HScannerLibraryStatus) CheckReadyStatus;
 
-`@property (nonatomic, retain) B4HCameraOverlayViewController *overlay;`
-`@property (nonatomic, assign) id <B4HScannerDelegate> delegate;`
-`@property (nonatomic, assign) B4HScannerOrientation scanOrientation;`
+@property (nonatomic, retain) B4HCameraOverlayViewController *overlay;
+@property (nonatomic, assign) id <B4HScannerDelegate> delegate;
+@property (nonatomic, assign) B4HScannerOrientation scanOrientation;
 
-`@end`
+@end`
 
 It’s possible to check whether scanning and recognition process is working, start and stop scanner by calling these functions: 
 `- (BOOL) isRunning;`
