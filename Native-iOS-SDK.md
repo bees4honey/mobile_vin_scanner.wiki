@@ -84,9 +84,13 @@ B4HScannerOrientation;
 @end
 
 It’s possible to check whether scanning and recognition process is working, start and stop scanner by calling these functions: 
+
 - (BOOL) isRunning;
+
 - (void) startScanning;
+
 - (void) startScanningWithOrientation:(B4HScannerOrientation) orientation;
+
 - (void) stopScanning;
 
 By default scanning is carried out horizontally (from left to right) along the line passing exactly in the middle of the screen in both portrait and landscape orientations. 
@@ -106,15 +110,16 @@ You can change scanning direction to vertical either by calling startScanningWit
 - (void) changeScanOrientation
 {   
     //parentScanner is instance of B4HScannerController
-    if (self.parentScanner.scanOrientation == B4HOrientationVertical)
-    {
-        self.parentScanner.scanOrientation = B4HOrientationHorizontal;
-    }
-    else
-    {
-        self.parentScanner.scanOrientation = B4HOrientationVertical;
-    }
-}
+
+    if (self.parentScanner.scanOrientation == B4HOrientationVertical)  
+    {  
+        self.parentScanner.scanOrientation = B4HOrientationHorizontal;  
+    }  
+    else  
+    {  
+        self.parentScanner.scanOrientation = B4HOrientationVertical;  
+    }  
+}  
 
 On a simulator scanning of a code is emulated by clicking "return code" button, located in the center of the screen.
 
