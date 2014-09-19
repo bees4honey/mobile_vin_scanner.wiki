@@ -39,6 +39,6 @@ The B4HScanner is a key class to get VIN Scanner functionality under Android pla
 
 ## Scanning VIN barcodes
 
-To scan the vin code should be scanned over the parse(byte[] data, int width, int height, Context context) method in B4HScanner class. The data byte array
+To scan the VIN code you should call parse(byte[] data, int width, int height, Context context) method in B4HScanner class. The data byte array is the image captured from the device camera and stored the NV21 format. The width and height store the size of the captured image in pixels.
 
-To scan the VIN code you need to scan 
+You can call parse method every time you capture a video frame from the device camera. Our VIN scanner is fast and reliable enough to scan the image and check if it contains the correct VIN code for several times per second without significant lags.
