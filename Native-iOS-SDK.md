@@ -51,11 +51,14 @@ SDK involves dependences from the following frameworks:
 * CoreMedia.framework
 * AVFoundation.framework
 * Security.framework
+* libstdc++.6.dylib
 
 **Important! **
 The application should be built with -ObjC key. SDK classes can't be used with iOS versions older than 5.0
 
 ## Description of classes and protocols
+
+You can get the description of the interfaces, enums and protocols in [ios documentation page](http://bees4honey.github.io/mobile_vin_scanner/documentation_ios/files.html)
 
 ### B4HScannerController
 The main scanner class. It displays an image from the camera without any control elements. There is a bees4honey logo in a trial mode. Both landscape and portrait orientations are supported. Start of a cam and the process of recognition happens at controller’s viewWillAppear. A stop and cam disability takes places at viewDidDisappear.
@@ -64,9 +67,9 @@ It is possible to check when SDK is ready for work by calling CheckReadyStatus -
 
     typedef enum
     {
-         	B4HOrientationHorizontal = 0,
-	        B4HOrientationVertical = 1
-    } 
+        B4HScannerHorizontal = 0,
+        B4HScannerVertical = 1
+    }
     B4HScannerOrientation;
     
     @interface B4HScannerController : UIViewController
