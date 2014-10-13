@@ -35,7 +35,7 @@ Technically everything you need to use the scanner are native libraries and B4HS
 
 ### B4HScanner
 
-The B4HScanner is a key class to get VIN Scanner functionality under Android platform. API of B4HScanner class is described in our [javadoc documentation](http://bees4honey.github.io/mobile_vin_scanner/android_javadoc/index.html). It is not necessary to us B4HScanner directly. You may communicate with our classes over the wrapper Activity from our Android demo application in our repository.
+The B4HScanner is a key class to get VIN Scanner functionality under Android platform. API of B4HScanner class is described in our [javadoc documentation](http://bees4honey.github.io/mobile_vin_scanner/documentation_android/index.html). It is not necessary to us B4HScanner directly. You may communicate with our classes over the wrapper Activity from our Android demo application in our repository.
 
 ## Scanning VIN barcodes
 
