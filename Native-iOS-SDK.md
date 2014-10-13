@@ -121,7 +121,18 @@ You can change scanning direction to vertical either by calling startScanningWit
         }  
     }  
 
-On a simulator scanning of a code is emulated by clicking "return code" button, located in the center of the screen.
+
+The 2D VIN codes are also supported. The 2D VIN scanner scans about one third of the screen in the center in both the vertical and horizontal orientation.
+
+![2D Scanning on vertical screen](https://lh6.googleusercontent.com/_olL-xbnrFfaA_vSHu8ZGGI2Oyxh_alOkuj1o6dc33XVfInp_oigytF0-_Zf83Wh4094KiHp7uQ=w1813-h866)
+
+
+![2D Scanning on horizontal screen](https://lh3.googleusercontent.com/AzCLHIt9UTrNUX740u8AOvtk9Jfmm6D0ZwAHMKRkCuIXy30ChtgmvuK0-eiQA59EZBL8gNusWKA=w1813-h866)
+
+
+### Simulator
+
+You can use our scanner via simulator. In simulator scanning of a code is emulated by clicking "return code" button, located in the center of the screen. In simulator scanner always returns constant value.
 
 ### CameraOverlayViewController
 The class serves for modification of scanner interface. Having inherited an arbitrary class from CameraOverlayViewController and having connected to scanner controller as an overlay property, it is possible to put view over scanner’s view. Correspondingly, presentation of CameraOverlayViewController should be transparent for a display of a picture from the cam.
