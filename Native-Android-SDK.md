@@ -83,4 +83,4 @@ The Scanner class is the wrapper activity which performs the following tasks:
 
 To scan the VIN code you should call parse(byte[] data, int width, int height, Context context) method in B4HScanner class. The data byte array is the image captured from the device camera and stored the NV21 format. The width and height store the size of the captured image in pixels.
 
-You can call parse method every time you capture a video frame from the device camera. Our VIN scanner is fast and reliable enough to scan the image and check if it contains the correct VIN code for several times per second without significant lags.
+You can call parse method every time when the device camera got focus on image (autofocus should be supported by device's camera). Our VIN scanner is fast and reliable enough to scan the image and check if it contains the correct VIN code for several times per second without significant lags.
